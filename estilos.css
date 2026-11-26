@@ -748,6 +748,10 @@ a:focus-visible {
 }
 
 .footer-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  justify-content: space-between;
   width: min(1120px, calc(100% - 2.5rem));
   margin: 1.5rem auto 0;
   padding-top: 1rem;
