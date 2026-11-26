@@ -87,17 +87,13 @@ a:focus-visible {
 }
 
 .brand-mark {
-  display: grid;
   flex-shrink: 0;
   width: 52px;
   height: 52px;
-  place-items: center;
+  object-fit: contain;
   border: 2px solid rgba(255, 255, 255, 0.7);
-  border-radius: 17px;
+  border-radius: 8px;
   background: rgba(255, 255, 255, 0.24);
-  font-size: 1rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
 }
 
 .brand strong,
