@@ -708,7 +708,7 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.footer-contact:hover span {
+a.footer-contact:hover span {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
